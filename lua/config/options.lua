@@ -37,6 +37,16 @@ opt.inccommand = "split"           -- display a split panel that displays all th
 -- opt.pumheight = 10             -- popup menu height
 -- opt.pumblend = 10              -- popup menu transparency
 
+-- Code lenses
+vim.lsp.codelens.enable(true)
+-- vim.api.nvim_create_autocmd("LspAttach", {
+--   callback = function(args)
+--     local client = vim.lsp.get_client_by_id(args.data.client_id)
+--     if client and client:supports_method("textDocument/codeLens") then
+--       vim.lsp.codelens.enable(true, { bufnr = args.buf })
+--     end
+--   end,
+-- })
 
 -- File operations --
 opt.backup = false                 -- выключаем backup файлов
@@ -58,7 +68,8 @@ opt.timeoutlen = 400 -- Время ожидания комбинаций кла�
 
 -- Code Folding --
 opt.foldenable = true
-opt.foldmethod = "expr"
+-- opt.foldmethod = "expr"
+opt.foldmethod = "manual"
 opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
 opt.foldlevel = 99       -- Set high fold level to keep all files open
 opt.foldlevelstart = 99
