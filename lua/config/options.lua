@@ -68,9 +68,10 @@ opt.timeoutlen = 400 -- Время ожидания комбинаций кла�
 
 -- Code Folding --
 opt.foldenable = true
+--all fold setting now in plugin treesitter setup() function
 -- opt.foldmethod = "expr"
-opt.foldmethod = "manual"
-opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+-- opt.foldmethod = "manual"
+-- opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
 opt.foldlevel = 99       -- Set high fold level to keep all files open
 opt.foldlevelstart = 99
 -- opt.foldnestmax = 1      -- fold only one level down

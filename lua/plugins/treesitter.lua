@@ -27,7 +27,8 @@ return {
       "vim",
       "vimdoc",
       "xml",
-      "yaml"
+      "yaml",
+      "toml"
     }
   },
   config = function(_, opts)
@@ -48,8 +49,9 @@ return {
             vim.treesitter.start()
 
             -- Configure code folding
-            -- vim.wo.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+            vim.wo.foldexpr = "v:lua.vim.treesitter.foldexpr()"
             vim.wo.foldmethod = "expr"
+            -- vim.wo.foldmethod = "manual"
             -- vim.wo.foldlevel = 99
 
             -- Enable treesitter-based indentation
