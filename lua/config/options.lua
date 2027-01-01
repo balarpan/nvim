@@ -47,6 +47,8 @@ vim.lsp.codelens.enable(true)
 --     end
 --   end,
 -- })
+vim.diagnostic.config({ virtual_text = true }) -- linter warnings right after line
+
 
 -- File operations --
 opt.backup = false                 -- выключаем backup файлов
